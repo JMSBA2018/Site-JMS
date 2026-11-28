@@ -45,7 +45,7 @@
                 linear-gradient(135deg, #051322 0%, #071b2d 50%, #0b2c47 100%);
             color: white;
             text-align: center;
-            padding: 55px 0 65px;
+            padding: 48px 0 54px;
         }
 
         .hero-logo {
@@ -71,14 +71,14 @@
             font-weight: bold;
             letter-spacing: 3px;
             color: #93c5fd;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         header h1 {
-            font-size: 2rem;
+            font-size: 1.9rem;
             line-height: 1.3;
             max-width: 850px;
-            margin: 0 auto 18px;
+            margin: 0 auto 16px;
             font-weight: 700;
         }
 
@@ -87,7 +87,7 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 10px;
-            margin: 0 auto 24px;
+            margin: 0 auto 22px;
         }
 
         .hero-servico {
@@ -123,7 +123,7 @@
            SEÇÕES GERAIS
         ================================================== */
         section {
-            padding: 40px 0;
+            padding: 36px 0;
         }
 
         .bg-white {
@@ -133,8 +133,9 @@
         h2 {
             text-align: center;
             color: var(--primary);
-            margin-bottom: 30px;
-            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 24px;
+            font-size: 2.1rem;
             font-weight: 700;
             letter-spacing: -0.5px;
         }
@@ -144,7 +145,7 @@
         ================================================== */
         .sobre-jms {
             background: #ffffff;
-            padding: 40px 0;
+            padding: 34px 0 28px;
             border-bottom: 1px solid #edf2f7;
         }
 
@@ -163,14 +164,14 @@
             letter-spacing: 1.5px;
             padding: 6px 16px;
             border-radius: 20px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             text-transform: uppercase;
         }
 
         .sobre-jms-texto p {
-            margin: 0 0 16px 0;
-            font-size: 1.15rem;
-            line-height: 1.7;
+            margin: 0 0 14px 0;
+            font-size: 1.12rem;
+            line-height: 1.65;
             color: #334155;
         }
 
@@ -185,7 +186,7 @@
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
-            align-items: start;
+            align-items: stretch;
         }
 
         .gallery-item {
@@ -196,17 +197,18 @@
             border: 1px solid #e2e8f0;
             display: flex;
             flex-direction: column;
+            height: 100%;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .gallery-item:hover {
-            transform: translateY(-5px);
+            transform: translateY(-4px);
             box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
         }
 
         .gallery-grid img {
             width: 100%;
-            height: 160px;
+            height: 165px;
             object-fit: cover;
             display: block;
         }
@@ -221,7 +223,7 @@
         .gallery-caption h3 {
             margin: 0 0 8px;
             color: var(--dark);
-            font-size: 1.1rem;
+            font-size: 1.08rem;
             font-weight: 700;
             line-height: 1.35;
         }
@@ -233,53 +235,83 @@
             line-height: 1.45;
         }
 
-        /* Card especial de Vendas com Arte de Fundo e Cartão Interativo */
-        .gallery-item.destaque-vendas {
+        /* Bloco dedicado de Venda Consultiva (fora da grade de serviços para não esticar colunas) */
+        .destaque-vendas {
+            margin-top: 32px;
             position: relative;
+            border-radius: 16px;
+            overflow: hidden;
             background:
-                linear-gradient(180deg, rgba(5, 19, 34, 0.88) 0%, rgba(7, 27, 45, 0.94) 100%),
+                linear-gradient(135deg, rgba(5, 19, 34, 0.92) 0%, rgba(7, 27, 45, 0.95) 60%, rgba(11, 44, 71, 0.92) 100%),
                 url("imagens/venda-consultiva-jms.webp") center / cover no-repeat;
             border: 2px solid #0066c8;
             color: #ffffff;
+            padding: 28px;
+            box-shadow: 0 10px 28px rgba(7, 27, 45, 0.14);
         }
 
-        .gallery-item.destaque-vendas .gallery-caption {
-            padding: 18px;
-            position: relative;
-            z-index: 1;
+        .destaque-vendas-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .destaque-vendas-info h3 {
+            color: #ffffff;
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+            line-height: 1.3;
+        }
+
+        .destaque-vendas-info p {
+            color: #e2e8f0;
+            font-size: 0.96rem;
+            line-height: 1.6;
+            margin: 0 0 14px;
+        }
+
+        .destaque-vendas-beneficios {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: #cbd5e1;
         }
 
         .badge-vendas {
             background: rgba(231, 241, 255, 0.95);
             color: var(--primary);
-            font-size: 0.72rem;
+            font-size: 0.75rem;
             font-weight: 800;
-            padding: 4px 10px;
+            padding: 5px 12px;
             border-radius: 12px;
             display: inline-block;
             text-transform: uppercase;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             width: fit-content;
         }
 
         .cartao-interativo-jms {
-            background: rgba(255, 255, 255, 0.97);
+            background: rgba(255, 255, 255, 0.98);
             color: var(--text);
-            border-radius: 10px;
-            padding: 14px;
+            border-radius: 12px;
+            padding: 18px;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
         }
 
         .cartao-interativo-jms .campo-grupo {
-            margin-bottom: 9px;
+            margin-bottom: 10px;
         }
 
         .cartao-interativo-jms label.rotulo-campo {
             display: block;
-            font-size: 0.76rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: #1e293b;
-            margin-bottom: 3px;
+            margin-bottom: 4px;
         }
 
         .cartao-interativo-jms input[type="text"],
@@ -289,7 +321,7 @@
             padding: 8px 10px;
             border: 1px solid #cbd5e1;
             border-radius: 6px;
-            font-size: 0.84rem;
+            font-size: 0.86rem;
             color: #0f172a;
             background: #ffffff;
             outline: none;
@@ -306,7 +338,7 @@
 
         .feedback-campo {
             display: block;
-            font-size: 0.73rem;
+            font-size: 0.74rem;
             margin-top: 3px;
             line-height: 1.3;
         }
@@ -325,13 +357,13 @@
             background: #f8fafc;
             border: 1px solid #cbd5e1;
             border-radius: 8px;
-            padding: 9px 10px;
+            padding: 10px;
             margin: 10px 0;
         }
 
         .bloco-escopo-compra .titulo-escopo {
             display: block;
-            font-size: 0.76rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: #1e293b;
             margin-bottom: 6px;
@@ -345,7 +377,7 @@
             border-radius: 6px;
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            font-size: 0.79rem;
+            font-size: 0.8rem;
             font-weight: 600;
             color: #0f172a;
             cursor: pointer;
@@ -404,10 +436,10 @@
             background: var(--accent);
             color: #ffffff;
             border: none;
-            padding: 11px 14px;
+            padding: 12px 14px;
             border-radius: 8px;
             font-weight: 800;
-            font-size: 0.86rem;
+            font-size: 0.88rem;
             cursor: pointer;
             transition: background 0.2s ease, transform 0.2s ease;
         }
@@ -422,15 +454,15 @@
         ================================================== */
         .calculadora-wrapper {
             background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
-            padding: 50px 40px;
+            padding: 36px 28px;
             border-radius: 16px;
-            margin-top: 50px;
+            margin-top: 32px;
             border: 1px solid #e2e8f0;
         }
 
         .calculadora-card {
             background: #ffffff;
-            padding: 40px;
+            padding: 32px;
             border-radius: 14px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
             border: 1px solid #e2e8f0;
@@ -444,7 +476,7 @@
         .atendimento-box {
             background: white;
             border-radius: 16px;
-            padding: 50px 40px;
+            padding: 40px 32px;
             box-shadow: 0 4px 20px rgba(0,0,0,0.04);
             max-width: 900px;
             margin: 0 auto;
@@ -453,17 +485,17 @@
         }
 
         .atendimento-box p {
-            font-size: 1.15rem;
+            font-size: 1.1rem;
             color: #334155;
             line-height: 1.7;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
         }
 
         footer {
             background-color: var(--dark);
             color: #94a3b8;
             text-align: center;
-            padding: 30px 0;
+            padding: 26px 0;
             font-size: 0.92rem;
         }
 
@@ -473,6 +505,10 @@
         @media (max-width: 1024px) {
             .gallery-grid {
                 grid-template-columns: repeat(2, 1fr);
+            }
+
+            .destaque-vendas-grid {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -505,11 +541,11 @@
             }
 
             section {
-                padding: 28px 0;
+                padding: 24px 0;
             }
 
             .sobre-jms {
-                padding: 28px 0;
+                padding: 24px 0 20px;
             }
 
             .sobre-jms-texto p {
@@ -519,7 +555,16 @@
 
             h2 {
                 font-size: 1.45rem;
-                margin-bottom: 20px;
+                margin-bottom: 18px;
+            }
+
+            .destaque-vendas {
+                margin-top: 24px;
+                padding: 18px 14px;
+            }
+
+            .destaque-vendas-info h3 {
+                font-size: 1.2rem;
             }
 
             .btn-whatsapp {
@@ -530,12 +575,16 @@
             }
 
             .calculadora-wrapper {
-                padding: 25px 15px;
-                margin-top: 30px;
+                padding: 22px 15px;
+                margin-top: 24px;
             }
 
             .calculadora-card {
                 padding: 20px 15px;
+            }
+
+            .atendimento-box {
+                padding: 28px 18px;
             }
         }
     </style>
@@ -637,7 +686,7 @@
             <div class="sobre-jms-texto">
                 <span class="sobre-jms-label">QUEM SOMOS</span>
                 <p>
-                    Desde 2018, a <strong>JMS Ar Condicionado e Refrigeração</strong> atua com soluções em climatização e refrigeração, unindo manutenção técnica, diagnóstico preciso e agora nossos clientes podem contar com nosso serviço de venda consultiva de ar-condicionado nas  linhas residencial e comercial, fortalecendo ainda mais a nossa parceria.
+                    Desde 2018, a <strong>JMS Ar Condicionado e Refrigeração</strong> atua com soluções em climatização e refrigeração, unindo manutenção técnica, diagnóstico preciso e agora nossos clientes podem contar com nosso serviço de venda consultiva de ar-condicionado nas linhas residencial e comercial, fortalecendo ainda mais a nossa parceria.
                 </p>
                 <p>
                     Combinamos experiência de campo com canais oficiais de fornecimento para orientar na escolha do equipamento ideal, com nota fiscal, garantia de fábrica, opção de instalação e suporte contínuo com padrão profissional para residências, comércios e empresas.
@@ -654,94 +703,6 @@
             <h2>Nossos Serviços</h2>
 
             <div class="gallery-grid">
-                <!-- SERVIÇO DESTAQUE: VENDA CONSULTIVA DE AR-CONDICIONADO -->
-                <div class="gallery-item destaque-vendas">
-                    <div class="gallery-caption">
-                        <span class="badge-vendas">Venda Consultiva • Black Friday</span>
-                        <h3 style="color: #ffffff; margin-bottom: 6px;">Compre seu ar-condicionado com orientação técnica</h3>
-                        <p style="color: #e2e8f0; font-size: 0.85rem; margin-bottom: 12px;">
-                            Ofertas da Black Friday em aparelhos novos com indicação do modelo ideal, nota fiscal, garantia de fábrica e opção de orçamento de instalação.
-                        </p>
-
-                        <form id="form-cartao-consultivo" class="cartao-interativo-jms" onsubmit="enviarCartaoConsultivo(event)" novalidate>
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-nome">Nome</label>
-                                <input type="text" id="lead-nome" placeholder="Seu nome completo" required>
-                                <span id="erro-nome" class="feedback-campo erro"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
-                                <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
-                                <span id="erro-telefone" class="feedback-campo erro"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-cpf">CPF</label>
-                                <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00" required>
-                                <span id="feedback-cpf" class="feedback-campo"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-email">E-mail (opcional)</label>
-                                <input type="email" id="lead-email" placeholder="seuemail@exemplo.com">
-                                <span id="erro-email" class="feedback-campo erro"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-cep">CEP</label>
-                                <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
-                                <span id="feedback-cep" class="feedback-campo"></span>
-                            </div>
-
-                            <div class="bloco-escopo-compra">
-                                <span class="titulo-escopo">O que você pretende adquirir?</span>
-                                <label class="opcao-caixa-escopo" for="escopo-apenas-aparelho">
-                                    <input type="radio" name="lead-escopo" id="escopo-apenas-aparelho" value="Somente o aparelho">
-                                    <span>Somente o aparelho</span>
-                                </label>
-                                <label class="opcao-caixa-escopo" for="escopo-aparelho-instalacao">
-                                    <input type="radio" name="lead-escopo" id="escopo-aparelho-instalacao" value="Aparelho + orçamento de instalação">
-                                    <span>Aparelho e também orçamento de instalação</span>
-                                </label>
-                                <span id="erro-escopo" class="feedback-campo erro"></span>
-                            </div>
-
-                            <label class="checkbox-ajuda" for="lead-ajuda">
-                                <input type="checkbox" id="lead-ajuda">
-                                <span>Preciso de ajuda para escolher o aparelho</span>
-                            </label>
-
-                            <div class="grade-especificacoes">
-                                <div class="campo-grupo" style="margin-bottom: 0;">
-                                    <label class="rotulo-campo" for="lead-marca">Marca</label>
-                                    <input type="text" id="lead-marca" placeholder="Ex: LG, Gree">
-                                </div>
-
-                                <div class="campo-grupo" style="margin-bottom: 0;">
-                                    <label class="rotulo-campo" for="lead-capacidade">Capacidade</label>
-                                    <input type="text" id="lead-capacidade" placeholder="Ex: 12.000 BTU">
-                                </div>
-
-                                <div class="campo-grupo" style="margin-bottom: 0;">
-                                    <label class="rotulo-campo" for="lead-voltagem">Voltagem</label>
-                                    <input type="text" id="lead-voltagem" placeholder="Ex: 220V / 110V">
-                                </div>
-
-                                <div class="campo-grupo" style="margin-bottom: 0;">
-                                    <label class="rotulo-campo" for="lead-modelo">Modelo</label>
-                                    <input type="text" id="lead-modelo" placeholder="Ex: Hi-Wall Inverter">
-                                </div>
-                            </div>
-                            <span id="erro-preferencias" class="feedback-campo erro"></span>
-
-                            <button type="submit" class="btn-enviar-cartao">
-                                RECEBER ORÇAMENTO NO WHATSAPP
-                            </button>
-                        </form>
-                    </div>
-                </div>
-
                 <!-- SERVIÇO 1 -->
                 <div class="gallery-item">
                     <img src="imagens/instalacao-ar-condicionado-gree.webp" alt="Split Hi-Wall">
@@ -785,6 +746,101 @@
                         <h3>Manutenção e reparo em lavadoras e lava e seca</h3>
                         <p>Avaliação mecânica e elétrica para restabelecer o funcionamento seguro do equipamento.</p>
                     </div>
+                </div>
+            </div>
+
+            <!-- VENDA CONSULTIVA DE AR-CONDICIONADO -->
+            <div class="destaque-vendas">
+                <div class="destaque-vendas-grid">
+                    <div class="destaque-vendas-info">
+                        <span class="badge-vendas">Venda Consultiva • Black Friday</span>
+                        <h3>Compre seu ar-condicionado com orientação técnica</h3>
+                        <p>
+                            Ofertas da Black Friday em aparelhos novos com indicação do modelo ideal, nota fiscal, garantia de fábrica e opção de orçamento de instalação.
+                        </p>
+                        <ul class="destaque-vendas-beneficios">
+                            <li>✓ Indicação técnica de capacidade, voltagem e modelo</li>
+                            <li>✓ Fornecimento oficial com nota fiscal e garantia de fábrica</li>
+                            <li>✓ Possibilidade de orçamento de instalação no mesmo atendimento</li>
+                        </ul>
+                    </div>
+
+                    <form id="form-cartao-consultivo" class="cartao-interativo-jms" onsubmit="enviarCartaoConsultivo(event)" novalidate>
+                        <div class="campo-grupo">
+                            <label class="rotulo-campo" for="lead-nome">Nome</label>
+                            <input type="text" id="lead-nome" placeholder="Seu nome completo" required>
+                            <span id="erro-nome" class="feedback-campo erro"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
+                            <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
+                            <span id="erro-telefone" class="feedback-campo erro"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label class="rotulo-campo" for="lead-cpf">CPF</label>
+                            <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00" required>
+                            <span id="feedback-cpf" class="feedback-campo"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label class="rotulo-campo" for="lead-email">E-mail (opcional)</label>
+                            <input type="email" id="lead-email" placeholder="seuemail@exemplo.com">
+                            <span id="erro-email" class="feedback-campo erro"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label class="rotulo-campo" for="lead-cep">CEP</label>
+                            <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
+                            <span id="feedback-cep" class="feedback-campo"></span>
+                        </div>
+
+                        <div class="bloco-escopo-compra">
+                            <span class="titulo-escopo">O que você pretende adquirir?</span>
+                            <label class="opcao-caixa-escopo" for="escopo-apenas-aparelho">
+                                <input type="radio" name="lead-escopo" id="escopo-apenas-aparelho" value="Somente o aparelho">
+                                <span>Somente o aparelho</span>
+                            </label>
+                            <label class="opcao-caixa-escopo" for="escopo-aparelho-instalacao">
+                                <input type="radio" name="lead-escopo" id="escopo-aparelho-instalacao" value="Aparelho + orçamento de instalação">
+                                <span>Aparelho e também orçamento de instalação</span>
+                            </label>
+                            <span id="erro-escopo" class="feedback-campo erro"></span>
+                        </div>
+
+                        <label class="checkbox-ajuda" for="lead-ajuda">
+                            <input type="checkbox" id="lead-ajuda">
+                            <span>Preciso de ajuda para escolher o aparelho</span>
+                        </label>
+
+                        <div class="grade-especificacoes">
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-marca">Marca</label>
+                                <input type="text" id="lead-marca" placeholder="Ex: LG, Gree">
+                            </div>
+
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-capacidade">Capacidade</label>
+                                <input type="text" id="lead-capacidade" placeholder="Ex: 12.000 BTU">
+                            </div>
+
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-voltagem">Voltagem</label>
+                                <input type="text" id="lead-voltagem" placeholder="Ex: 220V / 110V">
+                            </div>
+
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-modelo">Modelo</label>
+                                <input type="text" id="lead-modelo" placeholder="Ex: Hi-Wall Inverter">
+                            </div>
+                        </div>
+                        <span id="erro-preferencias" class="feedback-campo erro"></span>
+
+                        <button type="submit" class="btn-enviar-cartao">
+                            RECEBER ORÇAMENTO NO WHATSAPP
+                        </button>
+                    </form>
                 </div>
             </div>
 
