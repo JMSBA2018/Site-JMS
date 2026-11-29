@@ -320,10 +320,16 @@
             color: #0f172a;
             background: #ffffff;
             outline: none;
+            transition: opacity 0.2s ease, background 0.2s ease;
         }
 
         .cartao-interativo-jms input:focus {
             border-color: var(--primary);
+        }
+
+        .cartao-interativo-jms input:disabled {
+            background: #f1f5f9;
+            cursor: not-allowed;
         }
 
         .cartao-interativo-jms input.invalido {
@@ -801,7 +807,7 @@
                                 <span>Somente o aparelho</span>
                             </label>
                             <label class="opcao-caixa-escopo" for="escopo-aparelho-instalacao">
-                                <input type="radio" name="lead-escopo" id="escopo-aparelho-instalacao" value="Aparelho + orçamento de instalação">
+                                <input type="radio" name="lead-escopo" id="escopo-apenas-instalacao" value="Aparelho + orçamento de instalação">
                                 <span>Aparelho e orçamento de instalação</span>
                             </label>
                             <span id="erro-escopo" class="feedback-campo erro"></span>
@@ -809,7 +815,7 @@
 
                         <label class="checkbox-ajuda" for="lead-ajuda">
                             <input type="checkbox" id="lead-ajuda">
-                            <span>Preciso de ajuda para escolher o aparelho</span>
+                            <span>Ainda não sei marca ou capacidade (quero orientação)</span>
                         </label>
 
                         <div class="linha-dupla-campos">
@@ -1051,6 +1057,9 @@
 
     const erroPreferencias = document.getElementById('erro-preferencias');
     const erroEscopo = document.getElementById('erro-escopo');
+    const checkboxAjuda = document.getElementById('lead-ajuda');
+    const inputMarca = document.getElementById('lead-marca');
+    const inputCapacidade = document.getElementById('lead-capacidade');
 
     document.querySelectorAll('input[name="lead-escopo"]').forEach(function(radio) {
         radio.addEventListener('change', function() {
@@ -1058,12 +1067,27 @@
         });
     });
 
-    document.getElementById('lead-ajuda').addEventListener('change', function() {
+    function atualizarEstadoEspecificacoes() {
+        const semPreferencia = checkboxAjuda.checked;
+        if (semPreferencia) {
+            inputMarca.value = '';
+            inputCapacidade.value = '';
+        }
+        inputMarca.disabled = semPreferencia;
+        inputCapacidade.disabled = semPreferencia;
+        inputMarca.style.opacity = semPreferencia ? '0.55' : '1';
+        inputCapacidade.style.opacity = semPreferencia ? '0.55' : '1';
         erroPreferencias.innerText = '';
-    });
+    }
 
-    ['lead-marca', 'lead-capacidade'].forEach(function(id) {
-        document.getElementById(id).addEventListener('input', function() {
+    checkboxAjuda.addEventListener('change', atualizarEstadoEspecificacoes);
+
+    [inputMarca, inputCapacidade].forEach(function(campo) {
+        campo.addEventListener('input', function() {
+            if (this.value.trim() && checkboxAjuda.checked) {
+                checkboxAjuda.checked = false;
+                atualizarEstadoEspecificacoes();
+            }
             erroPreferencias.innerText = '';
         });
     });
@@ -1082,9 +1106,9 @@
         const cpf = cpfInput.value.trim();
         const cep = cepInput.value.trim();
         const escopoSelecionado = document.querySelector('input[name="lead-escopo"]:checked');
-        const precisaAjuda = document.getElementById('lead-ajuda').checked;
-        const marca = document.getElementById('lead-marca').value.trim();
-        const capacidade = document.getElementById('lead-capacidade').value.trim();
+        const precisaAjuda = checkboxAjuda.checked;
+        const marca = inputMarca.value.trim();
+        const capacidade = inputCapacidade.value.trim();
 
         let formularioValido = true;
 
@@ -1126,7 +1150,7 @@
 
         const informouAlgumaEspecificacao = Boolean(marca || capacidade);
         if (!precisaAjuda && !informouAlgumaEspecificacao) {
-            erroPreferencias.innerText = 'Marque que precisa de ajuda ou informe marca/capacidade.';
+            erroPreferencias.innerText = 'Marque que ainda não sabe marca/capacidade ou preencha ao menos um campo.';
             formularioValido = false;
         }
 
@@ -1140,7 +1164,7 @@
         mensagem += `• CPF: ${cpf}\n`;
         mensagem += `• CEP: ${cep}${enderecoCepValidado ? ` (${enderecoCepValidado})` : ''}\n`;
         mensagem += `• Interesse: ${escopoSelecionado.value}\n`;
-        if (precisaAjuda) mensagem += `• Orientação: Precisa de ajuda para escolher o aparelho\n`;
+        if (precisaAjuda) mensagem += `• Orientação: Ainda não sabe marca ou capacidade (quer orientação)\n`;
         if (marca) mensagem += `• Marca: ${marca}\n`;
         if (capacidade) mensagem += `• Capacidade: ${capacidade}\n`;
 
