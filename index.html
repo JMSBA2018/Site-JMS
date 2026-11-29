@@ -21,6 +21,10 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             margin: 0;
@@ -54,7 +58,7 @@
             height: auto;
             display: block;
             margin: 0 auto 8px;
-            filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+            filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
         }
 
         .hero-marca {
@@ -87,7 +91,7 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 10px;
-            margin: 0 auto 22px;
+            margin: 0 auto 24px;
         }
 
         .hero-servico {
@@ -100,17 +104,27 @@
             backdrop-filter: blur(4px);
         }
 
+        .hero-acoes {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
         .btn-whatsapp {
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             background-color: var(--accent);
             color: white;
-            padding: 12px 28px;
+            padding: 12px 26px;
             text-decoration: none;
             font-weight: bold;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             border-radius: 50px;
             box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
-            transition: all 0.3s ease;
+            transition: all 0.25s ease;
         }
 
         .btn-whatsapp:hover {
@@ -119,11 +133,32 @@
             box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
         }
 
+        .btn-vendas-topo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border: 1px solid rgba(147, 197, 253, 0.55);
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border-radius: 50px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-vendas-topo:hover {
+            transform: translateY(-2px);
+            background-color: rgba(0, 102, 200, 0.35);
+            border-color: #93c5fd;
+        }
+
         /* ==================================================
            SEÇÕES GERAIS
         ================================================== */
         section {
-            padding: 36px 0;
+            padding: 40px 0;
         }
 
         .bg-white {
@@ -145,12 +180,12 @@
         ================================================== */
         .sobre-jms {
             background: #ffffff;
-            padding: 34px 0 28px;
+            padding: 36px 0 30px;
             border-bottom: 1px solid #edf2f7;
         }
 
         .sobre-jms-grid {
-            max-width: 950px;
+            max-width: 960px;
             margin: 0 auto;
             text-align: center;
         }
@@ -170,7 +205,7 @@
 
         .sobre-jms-texto p {
             margin: 0 0 14px 0;
-            font-size: 1.12rem;
+            font-size: 1.1rem;
             line-height: 1.65;
             color: #334155;
         }
@@ -198,7 +233,7 @@
             display: flex;
             flex-direction: column;
             height: 100%;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
         .gallery-item:hover {
@@ -208,7 +243,7 @@
 
         .gallery-grid img {
             width: 100%;
-            height: 165px;
+            height: 175px;
             object-fit: cover;
             display: block;
         }
@@ -235,52 +270,95 @@
             line-height: 1.45;
         }
 
-        /* Card enxuto de Venda Consultiva */
+        /* ==================================================
+           CALCULADORA DE BTUS
+        ================================================== */
+        .calculadora-wrapper {
+            background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+            padding: 36px 28px;
+            border-radius: 16px;
+            margin-top: 32px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .calculadora-card {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+            border: 1px solid #e2e8f0;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        .calculadora-acoes-resultado {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        /* ==================================================
+           CARD DE VENDA CONSULTIVA
+        ================================================== */
         .destaque-vendas {
-            margin-top: 28px;
+            margin-top: 32px;
+            scroll-margin-top: 24px;
             position: relative;
             border-radius: 14px;
             overflow: hidden;
             background:
-                linear-gradient(135deg, rgba(5, 19, 34, 0.93) 0%, rgba(7, 27, 45, 0.96) 100%),
+                linear-gradient(135deg, rgba(5, 19, 34, 0.94) 0%, rgba(7, 27, 45, 0.97) 100%),
                 url("imagens/venda-consultiva-jms.webp") center / cover no-repeat;
             border: 2px solid #0066c8;
             color: #ffffff;
-            padding: 20px 22px;
-            box-shadow: 0 8px 24px rgba(7, 27, 45, 0.12);
+            padding: 26px 26px;
+            box-shadow: 0 10px 28px rgba(7, 27, 45, 0.14);
         }
 
         .destaque-vendas-grid {
             display: grid;
-            grid-template-columns: 0.9fr 1.1fr;
-            gap: 20px;
+            grid-template-columns: 0.92fr 1.08fr;
+            gap: 24px;
             align-items: center;
         }
 
         .destaque-vendas-info h3 {
             color: #ffffff;
-            margin: 0 0 6px;
-            font-size: 1.25rem;
+            margin: 0 0 10px;
+            font-size: 1.35rem;
             line-height: 1.3;
         }
 
         .destaque-vendas-info p {
             color: #cbd5e1;
-            font-size: 0.88rem;
-            line-height: 1.45;
+            font-size: 0.92rem;
+            line-height: 1.5;
+            margin: 0 0 12px;
+        }
+
+        .destaque-vendas-pontos {
+            list-style: none;
+            padding: 0;
             margin: 0;
+            color: #e2e8f0;
+            font-size: 0.86rem;
+            line-height: 1.5;
+        }
+
+        .destaque-vendas-pontos li {
+            margin-bottom: 5px;
         }
 
         .badge-vendas {
             background: rgba(231, 241, 255, 0.95);
             color: var(--primary);
-            font-size: 0.7rem;
+            font-size: 0.72rem;
             font-weight: 800;
-            padding: 4px 10px;
+            padding: 4px 11px;
             border-radius: 12px;
             display: inline-block;
             text-transform: uppercase;
-            margin-bottom: 8px;
+            margin-bottom: 10px;
             width: fit-content;
         }
 
@@ -288,35 +366,43 @@
             background: rgba(255, 255, 255, 0.98);
             color: var(--text);
             border-radius: 10px;
-            padding: 13px;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
         }
 
         .linha-dupla-campos {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 8px;
+            gap: 10px;
         }
 
         .cartao-interativo-jms .campo-grupo {
-            margin-bottom: 7px;
+            margin-bottom: 8px;
         }
 
         .cartao-interativo-jms label.rotulo-campo {
             display: block;
-            font-size: 0.73rem;
+            font-size: 0.74rem;
             font-weight: 700;
             color: #1e293b;
             margin-bottom: 2px;
         }
 
+        .dica-campo-discreta {
+            display: block;
+            font-size: 0.68rem;
+            color: #64748b;
+            margin-top: 2px;
+            line-height: 1.25;
+        }
+
         .cartao-interativo-jms input[type="text"],
         .cartao-interativo-jms input[type="tel"] {
             width: 100%;
-            padding: 7px 9px;
+            padding: 8px 10px;
             border: 1px solid #cbd5e1;
             border-radius: 6px;
-            font-size: 0.82rem;
+            font-size: 0.84rem;
             color: #0f172a;
             background: #ffffff;
             outline: none;
@@ -358,32 +444,32 @@
             background: #f8fafc;
             border: 1px solid #cbd5e1;
             border-radius: 7px;
-            padding: 7px 9px;
-            margin: 7px 0;
+            padding: 8px 10px;
+            margin: 8px 0;
         }
 
         .bloco-escopo-compra .titulo-escopo {
             display: block;
-            font-size: 0.73rem;
+            font-size: 0.74rem;
             font-weight: 700;
             color: #1e293b;
-            margin-bottom: 4px;
+            margin-bottom: 5px;
         }
 
         .opcao-caixa-escopo {
             display: flex;
             align-items: center;
             gap: 7px;
-            padding: 5px 7px;
+            padding: 6px 8px;
             border-radius: 5px;
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            font-size: 0.76rem;
+            font-size: 0.78rem;
             font-weight: 600;
             color: #0f172a;
             cursor: pointer;
             line-height: 1.3;
-            margin-bottom: 4px;
+            margin-bottom: 5px;
         }
 
         .opcao-caixa-escopo:last-of-type {
@@ -405,9 +491,9 @@
             background: #f0f7ff;
             border: 1px solid #b6d4fe;
             border-radius: 6px;
-            padding: 6px 8px;
-            margin: 7px 0;
-            font-size: 0.76rem;
+            padding: 7px 9px;
+            margin: 8px 0;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--primary-dark);
             cursor: pointer;
@@ -424,14 +510,14 @@
 
         .cartao-interativo-jms .btn-enviar-cartao {
             width: 100%;
-            margin-top: 6px;
+            margin-top: 8px;
             background: var(--accent);
             color: #ffffff;
             border: none;
-            padding: 10px 12px;
+            padding: 11px 12px;
             border-radius: 7px;
             font-weight: 800;
-            font-size: 0.82rem;
+            font-size: 0.84rem;
             cursor: pointer;
             transition: background 0.2s ease;
         }
@@ -441,53 +527,69 @@
         }
 
         /* ==================================================
-           CALCULADORA DE BTUS
-        ================================================== */
-        .calculadora-wrapper {
-            background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
-            padding: 36px 28px;
-            border-radius: 16px;
-            margin-top: 32px;
-            border: 1px solid #e2e8f0;
-        }
-
-        .calculadora-card {
-            background: #ffffff;
-            padding: 32px;
-            border-radius: 14px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-            border: 1px solid #e2e8f0;
-            max-width: 560px;
-            margin: 0 auto;
-        }
-
-        /* ==================================================
            ÁREA DE ATENDIMENTO & FOOTER
         ================================================== */
         .atendimento-box {
             background: white;
             border-radius: 16px;
-            padding: 40px 32px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
-            max-width: 900px;
+            padding: 40px 36px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            max-width: 960px;
             margin: 0 auto;
             border: 1px solid #e2e8f0;
             text-align: center;
         }
 
-        .atendimento-box p {
-            font-size: 1.1rem;
+        .atendimento-colunas {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            text-align: left;
+            margin: 20px 0 18px;
+        }
+
+        .atendimento-card-info {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 16px 18px;
+        }
+
+        .atendimento-card-info h3 {
+            margin: 0 0 6px;
+            font-size: 1rem;
+            color: var(--dark);
+        }
+
+        .atendimento-card-info p {
+            margin: 0;
+            font-size: 0.92rem;
             color: #334155;
-            line-height: 1.7;
-            margin-bottom: 22px;
+            line-height: 1.5;
+        }
+
+        .atendimento-dados-gerais {
+            font-size: 0.98rem;
+            color: #334155;
+            line-height: 1.65;
+            margin: 0 0 22px;
         }
 
         footer {
             background-color: var(--dark);
-            color: #94a3b8;
+            color: #cbd5e1;
             text-align: center;
-            padding: 26px 0;
-            font-size: 0.92rem;
+            padding: 28px 0;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        .footer-sub {
+            font-size: 0.82rem;
+            color: #94a3b8;
         }
 
         /* ==================================================
@@ -509,7 +611,7 @@
             }
 
             header {
-                padding: 35px 0 30px;
+                padding: 35px 0 32px;
             }
 
             header h1 {
@@ -520,6 +622,11 @@
 
             .hero-logo {
                 width: 200px;
+            }
+
+            .hero-acoes {
+                flex-direction: column;
+                gap: 10px;
             }
 
             .gallery-grid {
@@ -550,39 +657,42 @@
             }
 
             .destaque-vendas {
-                margin-top: 20px;
-                padding: 14px 12px;
+                margin-top: 22px;
+                padding: 16px 14px;
                 border-radius: 12px;
             }
 
             .destaque-vendas-grid {
-                gap: 12px;
+                gap: 14px;
             }
 
             .destaque-vendas-info h3 {
-                font-size: 1.08rem;
-                margin-bottom: 4px;
+                font-size: 1.12rem;
+                margin-bottom: 6px;
             }
 
             .destaque-vendas-info p {
-                font-size: 0.82rem;
-                line-height: 1.38;
+                font-size: 0.85rem;
+                line-height: 1.42;
             }
 
             .cartao-interativo-jms {
-                padding: 10px;
+                padding: 12px;
             }
 
-            .linha-dupla-campos {
+            .linha-dupla-campos,
+            .calculadora-acoes-resultado,
+            .atendimento-colunas {
                 grid-template-columns: 1fr;
-                gap: 0;
+                gap: 8px;
             }
 
-            .btn-whatsapp {
+            .btn-whatsapp,
+            .btn-vendas-topo {
                 width: 100%;
                 max-width: 100%;
                 padding: 13px 16px;
-                font-size: 0.95rem;
+                font-size: 0.94rem;
             }
 
             .calculadora-wrapper {
@@ -599,12 +709,13 @@
             }
         }
     </style>
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "HVACBusiness",
       "name": "JMS Ar Condicionado e Refrigeração",
-      "description": "Atuamos com soluções em instalação, manutenção e televendas consultivas em aparelhos de ar condicionado das linhas residencial e comercial. Atendemos residências, comércios e empresas em Camaçari, Lauro de Freitas, Salvador, Simões Filho, Dias d'Ávila, Mata de São João e litoral da região. Desde 2018, oferecemos orientação técnica na escolha do equipamento, diagnóstico preciso e suporte contínuo com padrão profissional.",
+      "description": "A JMS Ar Condicionado e Refrigeração atua com instalação, manutenção e higienização de ar-condicionado em Salvador, Camaçari, Lauro de Freitas, Simões Filho, Dias d'Ávila, Mata de São João e Litoral Norte desde 2018. Somos parceiros oficiais de grandes distribuidores e atuamos como consultores no fechamento de aparelhos conforme a necessidade ou o projeto, com orçamento, pedido direto nas plataformas oficiais, garantia de fábrica e entrega nacional.",
       "url": "https://www.jmsba.com.br/",
       "telephone": "+55-71-99683-6999",
       "foundingDate": "2018-02-16",
@@ -648,14 +759,8 @@
         "Simões Filho",
         "Dias d'Ávila",
         "Mata de São João",
-        "Abrantes",
-        "Guarajuba",
-        "Praia do Forte",
-        "Imbassaí",
-        "Arembepe",
-        "Jacuípe",
-        "Barra de Pojuca",
-        "Ponto Certo"
+        "Litoral Norte",
+        "Brasil"
       ],
       "sameAs": [
         "https://www.instagram.com/jms_ar_condicionado",
@@ -663,7 +768,6 @@
       ]
     }
     </script>
-
 </head>
 
 <body>
@@ -683,9 +787,14 @@
                 <span class="hero-servico">🧊 Refrigeração</span>
             </div>
 
-            <a href="https://wa.me/5571996836999?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento!" target="_blank" class="btn-whatsapp">
-                📲 SOLICITE ATENDIMENTO NO WHATSAPP
-            </a>
+            <div class="hero-acoes">
+                <a href="#venda-consultiva" class="btn-vendas-topo">
+                    🛒 IR PARA VENDA CONSULTIVA
+                </a>
+                <a href="https://wa.me/5571996836999?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento!" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                    📲 SOLICITE ATENDIMENTO NO WHATSAPP
+                </a>
+            </div>
         </div>
     </header>
 
@@ -697,17 +806,17 @@
             <div class="sobre-jms-texto">
                 <span class="sobre-jms-label">QUEM SOMOS</span>
                 <p>
-                    Desde 2018, a <strong>JMS Ar Condicionado e Refrigeração</strong> atua com soluções em climatização e refrigeração, unindo manutenção técnica, diagnóstico preciso e agora nossos clientes podem contar com nosso serviço de venda consultiva de ar-condicionado nas linhas residencial e comercial, fortalecendo ainda mais a nossa parceria.
+                    A <strong>JMS Ar Condicionado e Refrigeração</strong> atua com instalação, manutenção e higienização de ar-condicionado em Salvador, Camaçari, Lauro de Freitas, Simões Filho, Dias d'Ávila, Mata de São João e Litoral Norte desde 2018.
                 </p>
                 <p>
-                    Combinamos experiência de campo com canais oficiais de fornecimento para orientar na escolha do equipamento ideal, com nota fiscal, garantia de fábrica, opção de instalação e suporte contínuo com padrão profissional para residências, comércios e empresas.
+                    Somos parceiros oficiais de grandes distribuidores e atuamos como consultores no fechamento de aparelhos conforme a sua necessidade ou o seu projeto: avaliamos o ambiente, indicamos o equipamento ideal, montamos o orçamento e formalizamos o pedido diretamente nas plataformas oficiais dos parceiros, com garantia de fábrica e entrega nacional.
                 </p>
             </div>
         </div>
     </section>
 
     <!-- ==================================================
-         SERVIÇOS
+         SERVIÇOS, CALCULADORA E VENDA CONSULTIVA
     ================================================== -->
     <section class="bg-white">
         <div class="container">
@@ -760,86 +869,8 @@
                 </div>
             </div>
 
-            <!-- VENDA CONSULTIVA DE AR-CONDICIONADO (SIMPLIFICADO) -->
-            <div class="destaque-vendas">
-                <div class="destaque-vendas-grid">
-                    <div class="destaque-vendas-info">
-                        <span class="badge-vendas">Venda Consultiva</span>
-                        <h3>Compre seu ar-condicionado com orientação técnica</h3>
-                        <p>
-                            Aparelhos novos com nota fiscal, garantia de fábrica e opção de orçamento de instalação.
-                        </p>
-                    </div>
-
-                    <form id="form-cartao-consultivo" class="cartao-interativo-jms" onsubmit="enviarCartaoConsultivo(event)" novalidate>
-                        <div class="linha-dupla-campos">
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-nome">Nome</label>
-                                <input type="text" id="lead-nome" placeholder="Seu nome" required>
-                                <span id="erro-nome" class="feedback-campo erro"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
-                                <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
-                                <span id="erro-telefone" class="feedback-campo erro"></span>
-                            </div>
-                        </div>
-
-                        <div class="linha-dupla-campos">
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-cpf">CPF</label>
-                                <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00" required>
-                                <span id="feedback-cpf" class="feedback-campo"></span>
-                            </div>
-
-                            <div class="campo-grupo">
-                                <label class="rotulo-campo" for="lead-cep">CEP</label>
-                                <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
-                                <span id="feedback-cep" class="feedback-campo"></span>
-                            </div>
-                        </div>
-
-                        <div class="bloco-escopo-compra">
-                            <span class="titulo-escopo">O que você pretende adquirir?</span>
-                            <label class="opcao-caixa-escopo" for="escopo-apenas-aparelho">
-                                <input type="radio" name="lead-escopo" id="escopo-apenas-aparelho" value="Somente o aparelho">
-                                <span>Somente o aparelho</span>
-                            </label>
-                            <label class="opcao-caixa-escopo" for="escopo-aparelho-instalacao">
-                                <input type="radio" name="lead-escopo" id="escopo-apenas-instalacao" value="Aparelho + orçamento de instalação">
-                                <span>Aparelho e orçamento de instalação</span>
-                            </label>
-                            <span id="erro-escopo" class="feedback-campo erro"></span>
-                        </div>
-
-                        <label class="checkbox-ajuda" for="lead-ajuda">
-                            <input type="checkbox" id="lead-ajuda">
-                            <span>Ainda não sei marca ou capacidade (quero orientação)</span>
-                        </label>
-
-                        <div class="linha-dupla-campos">
-                            <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-marca">Marca (opcional)</label>
-                                <input type="text" id="lead-marca" placeholder="Ex: LG, Gree">
-                            </div>
-
-                            <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-capacidade">Capacidade (opcional)</label>
-                                <input type="text" id="lead-capacidade" placeholder="Ex: 12.000 BTU">
-                            </div>
-                        </div>
-                        <span id="erro-preferencias" class="feedback-campo erro"></span>
-
-                        <button type="submit" class="btn-enviar-cartao">
-                            RECEBER ORÇAMENTO NO WHATSAPP
-                        </button>
-                    </form>
-                </div>
-            </div>
-
-            <!-- CALCULADORA DE BTUS -->
-            <div class="calculadora-wrapper">
+            <!-- CALCULADORA DE BTUS (REPOSICIONADA ANTES DO FORMULÁRIO DE VENDA) -->
+            <div class="calculadora-wrapper" id="calculadora-btus">
                 <div style="text-align: center; max-width: 650px; margin: 0 auto 25px auto;">
                     <span style="background: #e7f1ff; color: var(--primary); padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px; display: inline-block; text-transform: uppercase;">
                         Ferramenta Prática
@@ -848,7 +879,7 @@
                         Calculadora JMS
                     </h3>
                     <p style="font-size: 0.92rem; color: #64748b; margin: 0;">
-                        Insira os dados abaixo para obter uma estimativa inicial da capacidade ideal para o seu ambiente.
+                        Descubra primeiro a estimativa inicial de BTU/h do seu ambiente antes de solicitar o orçamento.
                     </p>
                 </div>
 
@@ -881,7 +912,7 @@
                         </button>
                     </div>
 
-                    <button onclick="calcularEExibirResultado()" style="width: 100%; background: var(--primary); color: white; border: none; padding: 13px; margin-top: 18px; border-radius: 8px; font-weight: bold; font-size: 0.98rem; cursor: pointer; transition: background 0.2s;">
+                    <button type="button" onclick="calcularEExibirResultado()" style="width: 100%; background: var(--primary); color: white; border: none; padding: 13px; margin-top: 18px; border-radius: 8px; font-weight: bold; font-size: 0.98rem; cursor: pointer; transition: background 0.2s;">
                         CALCULAR CAPACIDADE
                     </button>
 
@@ -892,363 +923,114 @@
                         <div id="texto-potencia" style="font-size: 1.5rem; font-weight: 800; color: var(--primary); margin: 5px 0;">
                             -- BTU/h
                         </div>
-                        <p style="font-size: 0.83rem; color: #334155; margin-bottom: 12px;">
-                            Digite seu CEP abaixo e solicite orientação técnica e orçamento:
+                        <p style="font-size: 0.84rem; color: #334155; margin-bottom: 12px;">
+                            Informe seu CEP abaixo para enviar direto pelo WhatsApp ou levar a capacidade para o formulário:
                         </p>
 
-                        <input type="text" id="calc-cep" maxlength="9" placeholder="Digite o seu CEP" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; text-align: center; box-sizing: border-box; outline: none;">
+                        <input type="text" id="calc-cep" maxlength="9" placeholder="Digite o seu CEP (opcional)" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.9rem; text-align: center; box-sizing: border-box; outline: none;">
 
-                        <button onclick="enviarParaWhatsApp()" style="width: 100%; background: var(--accent); color: white; border: none; padding: 12px; border-radius: 8px; font-weight: bold; font-size: 0.92rem; cursor: pointer;">
-                            📲 Solicitar Orçamento no WhatsApp
-                        </button>
+                        <div class="calculadora-acoes-resultado">
+                            <button type="button" onclick="enviarParaWhatsApp()" style="width: 100%; background: var(--accent); color: white; border: none; padding: 11px 10px; border-radius: 8px; font-weight: bold; font-size: 0.86rem; cursor: pointer;">
+                                📲 Orçar no WhatsApp
+                            </button>
+                            <button type="button" onclick="levarCapacidadeParaFormulario()" style="width: 100%; background: var(--primary); color: white; border: none; padding: 11px 10px; border-radius: 8px; font-weight: bold; font-size: 0.86rem; cursor: pointer;">
+                                🛒 Preencher Cotação
+                            </button>
+                        </div>
 
                         <span style="font-size: 0.73rem; color: #64748b; display: block; margin-top: 8px;">
-                            Estimativa inicial sujeita à avaliação técnica do ambiente • Nota fiscal e garantia de fábrica
+                            Estimativa inicial sujeita à avaliação técnica do ambiente • Garantia de fábrica e entrega nacional
                         </span>
                     </div>
                 </div>
             </div>
+
+            <!-- VENDA CONSULTIVA DE AR-CONDICIONADO -->
+            <div class="destaque-vendas" id="venda-consultiva">
+                <div class="destaque-vendas-grid">
+                    <div class="destaque-vendas-info">
+                        <span class="badge-vendas">Venda Consultiva</span>
+                        <h3>Compre seu ar-condicionado com orientação técnica</h3>
+                        <p>
+                            Somos parceiros oficiais de grandes distribuidores e atuamos como consultores no fechamento de aparelhos conforme a sua necessidade ou o seu projeto.
+                        </p>
+                        <ul class="destaque-vendas-pontos">
+                            <li>✓ Orientação técnica para escolher o modelo e a capacidade ideais</li>
+                            <li>✓ Pedido formalizado diretamente nas plataformas oficiais dos parceiros</li>
+                            <li>✓ Garantia de fábrica, nota fiscal e entrega para todo o Brasil</li>
+                        </ul>
+                    </div>
+
+                    <form id="form-cartao-consultivo" class="cartao-interativo-jms" onsubmit="enviarCartaoConsultivo(event)" novalidate>
+                        <div class="linha-dupla-campos">
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-nome">Nome</label>
+                                <input type="text" id="lead-nome" placeholder="Seu nome" required>
+                                <span id="erro-nome" class="feedback-campo erro"></span>
+                            </div>
+
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
+                                <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
+                                <span id="erro-telefone" class="feedback-campo erro"></span>
+                            </div>
+                        </div>
+
+                        <div class="linha-dupla-campos">
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-cpf">CPF (opcional na cotação)</label>
+                                <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00">
+                                <span class="dica-campo-discreta">Usado apenas no cadastro e emissão do pedido/NF.</span>
+                                <span id="feedback-cpf" class="feedback-campo"></span>
+                            </div>
+
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-cep">CEP</label>
+                                <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
+                                <span class="dica-campo-discreta">Para cálculo de frete e entrega nacional.</span>
+                                <span id="feedback-cep" class="feedback-campo"></span>
+                            </div>
+                        </div>
+
+                        <div class="bloco-escopo-compra">
+                            <span class="titulo-escopo">O que você pretende adquirir?</span>
+                            <label class="opcao-caixa-escopo" for="escopo-apenas-aparelho">
+                                <input type="radio" name="lead-escopo" id="escopo-apenas-aparelho" value="Somente o aparelho">
+                                <span>Somente o aparelho</span>
+                            </label>
+                            <label class="opcao-caixa-escopo" for="escopo-apenas-instalacao">
+                                <input type="radio" name="lead-escopo" id="escopo-apenas-instalacao" value="Aparelho + orçamento de instalação">
+                                <span>Aparelho e orçamento de instalação</span>
+                            </label>
+                            <span id="erro-escopo" class="feedback-campo erro"></span>
+                        </div>
+
+                        <label class="checkbox-ajuda" for="lead-ajuda">
+                            <input type="checkbox" id="lead-ajuda">
+                            <span>Ainda não sei marca ou capacidade (quero orientação)</span>
+                        </label>
+
+                        <div class="linha-dupla-campos">
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-marca">Marca (opcional)</label>
+                                <input type="text" id="lead-marca" placeholder="Ex: LG, Gree">
+                            </div>
+
+                            <div class="campo-grupo" style="margin-bottom: 0;">
+                                <label class="rotulo-campo" for="lead-capacidade">Capacidade (opcional)</label>
+                                <input type="text" id="lead-capacidade" placeholder="Ex: 12.000 BTU">
+                            </div>
+                        </div>
+                        <span id="erro-preferencias" class="feedback-campo erro"></span>
+
+                        <button type="submit" class="btn-enviar-cartao">
+                            RECEBER ORÇAMENTO NO WHATSAPP
+                        </button>
+                    </form>
+                </div>
+            </div>
         </div>
     </section>
-
-    <!-- SCRIPT DO CARTÃO INTERATIVO E DA CALCULADORA -->
-    <script>
-    let enderecoCepValidado = "";
-    let cepValidadoComSucesso = false;
-
-    function formatarTelefone(valor) {
-        const digitos = valor.replace(/\D/g, '').slice(0, 11);
-        if (digitos.length <= 2) return digitos.length ? `(${digitos}` : '';
-        if (digitos.length <= 6) return `(${digitos.slice(0, 2)}) ${digitos.slice(2)}`;
-        if (digitos.length <= 10) {
-            return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 6)}-${digitos.slice(6)}`;
-        }
-        return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 7)}-${digitos.slice(7)}`;
-    }
-
-    function formatarCPF(valor) {
-        const digitos = valor.replace(/\D/g, '').slice(0, 11);
-        return digitos
-            .replace(/(\d{3})(\d)/, '$1.$2')
-            .replace(/(\d{3})(\d)/, '$1.$2')
-            .replace(/(\d{3})(\d{1,2})$/, '$1-$2');
-    }
-
-    function validarCPF(cpfFormatado) {
-        const cpf = cpfFormatado.replace(/\D/g, '');
-        if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) {
-            return false;
-        }
-
-        let soma = 0;
-        for (let i = 0; i < 9; i++) {
-            soma += parseInt(cpf.charAt(i), 10) * (10 - i);
-        }
-        let resto = (soma * 10) % 11;
-        if (resto === 10 || resto === 11) resto = 0;
-        if (resto !== parseInt(cpf.charAt(9), 10)) return false;
-
-        soma = 0;
-        for (let i = 0; i < 10; i++) {
-            soma += parseInt(cpf.charAt(i), 10) * (11 - i);
-        }
-        resto = (soma * 10) % 11;
-        if (resto === 10 || resto === 11) resto = 0;
-        if (resto !== parseInt(cpf.charAt(10), 10)) return false;
-
-        return true;
-    }
-
-    function formatarCEP(valor) {
-        const digitos = valor.replace(/\D/g, '').slice(0, 8);
-        return digitos.replace(/(\d{5})(\d)/, '$1-$2');
-    }
-
-    async function consultarEValidarCEP(cepFormatado) {
-        const inputCep = document.getElementById('lead-cep');
-        const feedbackCep = document.getElementById('feedback-cep');
-        const cepLimpo = cepFormatado.replace(/\D/g, '');
-
-        cepValidadoComSucesso = false;
-        enderecoCepValidado = "";
-
-        if (cepLimpo.length !== 8) {
-            inputCep.classList.add('invalido');
-            feedbackCep.className = 'feedback-campo erro';
-            feedbackCep.innerText = 'Informe um CEP válido com 8 dígitos.';
-            return false;
-        }
-
-        feedbackCep.className = 'feedback-campo';
-        feedbackCep.style.color = '#475569';
-        feedbackCep.innerText = 'Verificando CEP...';
-
-        try {
-            const resposta = await fetch(`https://viacep.com.br/ws/${cepLimpo}/json/`);
-            const dados = await resposta.json();
-
-            if (dados.erro) {
-                inputCep.classList.add('invalido');
-                feedbackCep.className = 'feedback-campo erro';
-                feedbackCep.innerText = 'CEP não encontrado. Confira o número digitado.';
-                return false;
-            }
-
-            inputCep.classList.remove('invalido');
-            feedbackCep.className = 'feedback-campo ok';
-            feedbackCep.style.color = '';
-            const partes = [dados.localidade, dados.uf, dados.bairro].filter(Boolean);
-            enderecoCepValidado = partes.join(' - ');
-            feedbackCep.innerText = `CEP confirmado: ${enderecoCepValidado}`;
-            cepValidadoComSucesso = true;
-            return true;
-        } catch (erro) {
-            inputCep.classList.remove('invalido');
-            feedbackCep.className = 'feedback-campo ok';
-            feedbackCep.style.color = '';
-            feedbackCep.innerText = 'CEP formatado (validação online indisponível no momento).';
-            cepValidadoComSucesso = true;
-            return true;
-        }
-    }
-
-    const campoTelefone = document.getElementById('lead-telefone');
-    const erroTelefone = document.getElementById('erro-telefone');
-    campoTelefone.addEventListener('input', function() {
-        this.value = formatarTelefone(this.value);
-        if (this.value.replace(/\D/g, '').length >= 10) {
-            this.classList.remove('invalido');
-            erroTelefone.innerText = '';
-        }
-    });
-
-    const campoCpf = document.getElementById('lead-cpf');
-    const feedbackCpf = document.getElementById('feedback-cpf');
-
-    campoCpf.addEventListener('input', function() {
-        this.value = formatarCPF(this.value);
-        if (this.value.replace(/\D/g, '').length === 11) {
-            if (validarCPF(this.value)) {
-                this.classList.remove('invalido');
-                feedbackCpf.className = 'feedback-campo ok';
-                feedbackCpf.innerText = 'CPF válido.';
-            } else {
-                this.classList.add('invalido');
-                feedbackCpf.className = 'feedback-campo erro';
-                feedbackCpf.innerText = 'CPF inválido. Verifique os números.';
-            }
-        } else {
-            this.classList.remove('invalido');
-            feedbackCpf.innerText = '';
-        }
-    });
-
-    const campoCep = document.getElementById('lead-cep');
-    campoCep.addEventListener('input', function() {
-        this.value = formatarCEP(this.value);
-        cepValidadoComSucesso = false;
-        if (this.value.replace(/\D/g, '').length === 8) {
-            consultarEValidarCEP(this.value);
-        } else {
-            document.getElementById('feedback-cep').innerText = '';
-            this.classList.remove('invalido');
-        }
-    });
-
-    const erroPreferencias = document.getElementById('erro-preferencias');
-    const erroEscopo = document.getElementById('erro-escopo');
-    const checkboxAjuda = document.getElementById('lead-ajuda');
-    const inputMarca = document.getElementById('lead-marca');
-    const inputCapacidade = document.getElementById('lead-capacidade');
-
-    document.querySelectorAll('input[name="lead-escopo"]').forEach(function(radio) {
-        radio.addEventListener('change', function() {
-            erroEscopo.innerText = '';
-        });
-    });
-
-    function atualizarEstadoEspecificacoes() {
-        const semPreferencia = checkboxAjuda.checked;
-        if (semPreferencia) {
-            inputMarca.value = '';
-            inputCapacidade.value = '';
-        }
-        inputMarca.disabled = semPreferencia;
-        inputCapacidade.disabled = semPreferencia;
-        inputMarca.style.opacity = semPreferencia ? '0.55' : '1';
-        inputCapacidade.style.opacity = semPreferencia ? '0.55' : '1';
-        erroPreferencias.innerText = '';
-    }
-
-    checkboxAjuda.addEventListener('change', atualizarEstadoEspecificacoes);
-
-    [inputMarca, inputCapacidade].forEach(function(campo) {
-        campo.addEventListener('input', function() {
-            if (this.value.trim() && checkboxAjuda.checked) {
-                checkboxAjuda.checked = false;
-                atualizarEstadoEspecificacoes();
-            }
-            erroPreferencias.innerText = '';
-        });
-    });
-
-    async function enviarCartaoConsultivo(event) {
-        event.preventDefault();
-
-        const nomeInput = document.getElementById('lead-nome');
-        const telefoneInput = document.getElementById('lead-telefone');
-        const cpfInput = document.getElementById('lead-cpf');
-        const cepInput = document.getElementById('lead-cep');
-        const erroNome = document.getElementById('erro-nome');
-
-        const nome = nomeInput.value.trim();
-        const telefone = telefoneInput.value.trim();
-        const cpf = cpfInput.value.trim();
-        const cep = cepInput.value.trim();
-        const escopoSelecionado = document.querySelector('input[name="lead-escopo"]:checked');
-        const precisaAjuda = checkboxAjuda.checked;
-        const marca = inputMarca.value.trim();
-        const capacidade = inputCapacidade.value.trim();
-
-        let formularioValido = true;
-
-        erroNome.innerText = '';
-        erroTelefone.innerText = '';
-        erroEscopo.innerText = '';
-        erroPreferencias.innerText = '';
-        nomeInput.classList.remove('invalido');
-        telefoneInput.classList.remove('invalido');
-
-        if (nome.length < 2) {
-            nomeInput.classList.add('invalido');
-            erroNome.innerText = 'Informe seu nome.';
-            formularioValido = false;
-        }
-
-        if (telefone.replace(/\D/g, '').length < 10) {
-            telefoneInput.classList.add('invalido');
-            erroTelefone.innerText = 'Informe um telefone/WhatsApp com DDD.';
-            formularioValido = false;
-        }
-
-        if (!validarCPF(cpf)) {
-            cpfInput.classList.add('invalido');
-            feedbackCpf.className = 'feedback-campo erro';
-            feedbackCpf.innerText = 'Informe um CPF válido.';
-            formularioValido = false;
-        }
-
-        const cepOk = cepValidadoComSucesso ? true : await consultarEValidarCEP(cep);
-        if (!cepOk) {
-            formularioValido = false;
-        }
-
-        if (!escopoSelecionado) {
-            erroEscopo.innerText = 'Selecione o que você pretende adquirir.';
-            formularioValido = false;
-        }
-
-        const informouAlgumaEspecificacao = Boolean(marca || capacidade);
-        if (!precisaAjuda && !informouAlgumaEspecificacao) {
-            erroPreferencias.innerText = 'Marque que ainda não sabe marca/capacidade ou preencha ao menos um campo.';
-            formularioValido = false;
-        }
-
-        if (!formularioValido) {
-            return;
-        }
-
-        let mensagem = `Olá, JMS! Vim pela *Venda Consultiva* no site e gostaria de um orçamento:\n\n`;
-        mensagem += `• Nome: ${nome}\n`;
-        mensagem += `• Telefone: ${telefone}\n`;
-        mensagem += `• CPF: ${cpf}\n`;
-        mensagem += `• CEP: ${cep}${enderecoCepValidado ? ` (${enderecoCepValidado})` : ''}\n`;
-        mensagem += `• Interesse: ${escopoSelecionado.value}\n`;
-        if (precisaAjuda) mensagem += `• Orientação: Ainda não sabe marca ou capacidade (quer orientação)\n`;
-        if (marca) mensagem += `• Marca: ${marca}\n`;
-        if (capacidade) mensagem += `• Capacidade: ${capacidade}\n`;
-
-        const numeroWhatsApp = "5571996836999";
-        const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
-        window.open(url, '_blank');
-    }
-
-    let fatorSolSelecionado = 600;
-    let potenciaCalculadaGlobal = 0;
-
-    function selecionarSol(valor, tipo) {
-        fatorSolSelecionado = valor;
-        const btnManha = document.getElementById('btn-sol-manha');
-        const btnTarde = document.getElementById('btn-sol-tarde');
-
-        if (tipo === 'manha') {
-            btnManha.style.border = '2px solid #0066c8';
-            btnManha.style.background = '#e7f1ff';
-            btnManha.style.color = '#0066c8';
-            btnManha.style.fontWeight = '700';
-
-            btnTarde.style.border = '1px solid #cbd5e1';
-            btnTarde.style.background = '#ffffff';
-            btnTarde.style.color = '#64748b';
-            btnTarde.style.fontWeight = '600';
-        } else {
-            btnTarde.style.border = '2px solid #0066c8';
-            btnTarde.style.background = '#e7f1ff';
-            btnTarde.style.color = '#0066c8';
-            btnTarde.style.fontWeight = '700';
-
-            btnManha.style.border = '1px solid #cbd5e1';
-            btnManha.style.background = '#ffffff';
-            btnManha.style.color = '#64748b';
-            btnManha.style.fontWeight = '600';
-        }
-    }
-
-    function calcularEExibirResultado() {
-        const areaInput = document.getElementById('calc-area').value;
-        const area = parseFloat(areaInput);
-        const pessoas = parseInt(document.getElementById('calc-pessoas').value, 10);
-
-        if (!area || area <= 0) {
-            alert("Por favor, informe a área aproximada em m².");
-            return;
-        }
-
-        let btu = area * fatorSolSelecionado;
-        if (pessoas > 2) {
-            btu += (pessoas - 2) * 600;
-        }
-
-        if (btu <= 9000) potenciaCalculadaGlobal = 9000;
-        else if (btu <= 12000) potenciaCalculadaGlobal = 12000;
-        else if (btu <= 18000) potenciaCalculadaGlobal = 18000;
-        else if (btu <= 24000) potenciaCalculadaGlobal = 24000;
-        else if (btu <= 30000) potenciaCalculadaGlobal = 30000;
-        else potenciaCalculadaGlobal = 36000;
-
-        document.getElementById('texto-potencia').innerText = `${potenciaCalculadaGlobal.toLocaleString('pt-BR')} BTU/h`;
-
-        const painel = document.getElementById('painel-resultado');
-        painel.style.display = 'block';
-        painel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-
-    function enviarParaWhatsApp() {
-        const area = document.getElementById('calc-area').value;
-        const pessoas = document.getElementById('calc-pessoas').value;
-        const cep = document.getElementById('calc-cep').value.trim();
-
-        let textoMensagem = `Olá, JMS! ❄️\n\nGostaria de um orçamento para aquisição de um ar-condicionado:\n• Potência estimada: ${potenciaCalculadaGlobal.toLocaleString('pt-BR')} BTU/h\n• Área: ${area} m²\n• Pessoas: ${pessoas}`;
-
-        if (cep) {
-            textoMensagem += `\n• CEP: ${cep}`;
-        }
-
-        const numeroWhatsApp = "5571996836999";
-        const urlFinal = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(textoMensagem)}`;
-        window.open(urlFinal, '_blank');
-    }
-    </script>
 
     <!-- ==================================================
          ÁREA DE ATENDIMENTO
@@ -1257,16 +1039,29 @@
         <div class="container">
             <div class="atendimento-box">
                 <h2>📍 Área de Atendimento</h2>
-                <p>
+
+                <div class="atendimento-colunas">
+                    <div class="atendimento-card-info">
+                        <h3>🔧 Serviços Técnicos Presenciais</h3>
+                        <p>
+                            Instalação, manutenção e higienização em Camaçari, Salvador, Lauro de Freitas, Simões Filho, Dias d'Ávila, Mata de São João e Litoral Norte.
+                        </p>
+                    </div>
+
+                    <div class="atendimento-card-info">
+                        <h3>🛒 Venda Consultiva e Entrega</h3>
+                        <p>
+                            Atendimento consultivo para escolha e fechamento de aparelhos com pedido nas plataformas oficiais e entrega para todo o Brasil.
+                        </p>
+                    </div>
+                </div>
+
+                <p class="atendimento-dados-gerais">
                     <strong>Endereço:</strong> R. da Glória, 8 - Loja 4 - Gleba C, Camaçari - BA<br>
-                    <strong>Locais Atendidos:</strong> Camaçari | Salvador | Lauro de Freitas | Região Metropolitana e Litoral<br>
-                    <strong>Contato:</strong> (71) 99683-6999
-                </p>
-                <p style="font-size: 0.9rem; color: #64748b; margin-top: -10px; margin-bottom: 25px;">
-                    Consulte disponibilidade de agenda para outras localidades.
+                    <strong>Contato / WhatsApp:</strong> (71) 99683-6999
                 </p>
 
-                <a href="https://wa.me/5571996836999?text=Olá,%20gostaria%20de%20consultar%20disponibilidade%20para%20minha%20região." target="_blank" class="btn-whatsapp">
+                <a href="https://wa.me/5571996836999?text=Olá,%20gostaria%20de%20falar%20com%20a%20JMS%20sobre%20serviços%20ou%20venda%20consultiva." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
                     📲 FALE COM A JMS NO WHATSAPP
                 </a>
             </div>
@@ -1279,8 +1074,387 @@
     <footer>
         <div class="container">
             <p>&copy; 2018-2026 JMS Ar Condicionado e Refrigeração - Todos os direitos reservados.</p>
+            <p class="footer-sub">CNPJ 29.694.983/0001-95 • R. da Glória, 8, Loja 4, Gleba C, Camaçari - BA • (71) 99683-6999 • www.jmsba.com.br</p>
         </div>
     </footer>
 
+    <!-- ==================================================
+         SCRIPTS DO FORMULÁRIO E CALCULADORA
+    ================================================== -->
+    <script>
+        let enderecoCepValidado = "";
+        let cepValidadoComSucesso = false;
+
+        function formatarTelefone(valor) {
+            const digitos = valor.replace(/\D/g, '').slice(0, 11);
+            if (digitos.length <= 2) return digitos.length ? `(${digitos}` : '';
+            if (digitos.length <= 6) return `(${digitos.slice(0, 2)}) ${digitos.slice(2)}`;
+            if (digitos.length <= 10) {
+                return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 6)}-${digitos.slice(6)}`;
+            }
+            return `(${digitos.slice(0, 2)}) ${digitos.slice(2, 7)}-${digitos.slice(7)}`;
+        }
+
+        function formatarCPF(valor) {
+            const digitos = valor.replace(/\D/g, '').slice(0, 11);
+            return digitos
+                .replace(/(\d{3})(\d)/, '$1.$2')
+                .replace(/(\d{3})(\d)/, '$1.$2')
+                .replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+        }
+
+        function validarCPF(cpfFormatado) {
+            const cpf = cpfFormatado.replace(/\D/g, '');
+            if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) {
+                return false;
+            }
+
+            let soma = 0;
+            for (let i = 0; i < 9; i++) {
+                soma += parseInt(cpf.charAt(i), 10) * (10 - i);
+            }
+            let resto = (soma * 10) % 11;
+            if (resto === 10 || resto === 11) resto = 0;
+            if (resto !== parseInt(cpf.charAt(9), 10)) return false;
+
+            soma = 0;
+            for (let i = 0; i < 10; i++) {
+                soma += parseInt(cpf.charAt(i), 10) * (11 - i);
+            }
+            resto = (soma * 10) % 11;
+            if (resto === 10 || resto === 11) resto = 0;
+            if (resto !== parseInt(cpf.charAt(10), 10)) return false;
+
+            return true;
+        }
+
+        function formatarCEP(valor) {
+            const digitos = valor.replace(/\D/g, '').slice(0, 8);
+            return digitos.replace(/(\d{5})(\d)/, '$1-$2');
+        }
+
+        async function consultarEValidarCEP(cepFormatado) {
+            const inputCep = document.getElementById('lead-cep');
+            const feedbackCep = document.getElementById('feedback-cep');
+            const cepLimpo = cepFormatado.replace(/\D/g, '');
+
+            cepValidadoComSucesso = false;
+            enderecoCepValidado = "";
+
+            if (cepLimpo.length !== 8) {
+                inputCep.classList.add('invalido');
+                feedbackCep.className = 'feedback-campo erro';
+                feedbackCep.innerText = 'Informe um CEP válido com 8 dígitos.';
+                return false;
+            }
+
+            feedbackCep.className = 'feedback-campo';
+            feedbackCep.style.color = '#475569';
+            feedbackCep.innerText = 'Verificando CEP...';
+
+            try {
+                const resposta = await fetch(`https://viacep.com.br/ws/${cepLimpo}/json/`);
+                const dados = await resposta.json();
+
+                if (dados.erro) {
+                    inputCep.classList.add('invalido');
+                    feedbackCep.className = 'feedback-campo erro';
+                    feedbackCep.innerText = 'CEP não encontrado. Confira o número digitado.';
+                    return false;
+                }
+
+                inputCep.classList.remove('invalido');
+                feedbackCep.className = 'feedback-campo ok';
+                feedbackCep.style.color = '';
+                const partes = [dados.localidade, dados.uf, dados.bairro].filter(Boolean);
+                enderecoCepValidado = partes.join(' - ');
+                feedbackCep.innerText = `CEP confirmado: ${enderecoCepValidado}`;
+                cepValidadoComSucesso = true;
+                return true;
+            } catch (erro) {
+                inputCep.classList.remove('invalido');
+                feedbackCep.className = 'feedback-campo ok';
+                feedbackCep.style.color = '';
+                feedbackCep.innerText = 'CEP formatado (validação online indisponível no momento).';
+                cepValidadoComSucesso = true;
+                return true;
+            }
+        }
+
+        const campoTelefone = document.getElementById('lead-telefone');
+        const erroTelefone = document.getElementById('erro-telefone');
+        campoTelefone.addEventListener('input', function () {
+            this.value = formatarTelefone(this.value);
+            if (this.value.replace(/\D/g, '').length >= 10) {
+                this.classList.remove('invalido');
+                erroTelefone.innerText = '';
+            }
+        });
+
+        const campoCpf = document.getElementById('lead-cpf');
+        const feedbackCpf = document.getElementById('feedback-cpf');
+
+        campoCpf.addEventListener('input', function () {
+            this.value = formatarCPF(this.value);
+            const digitos = this.value.replace(/\D/g, '');
+            if (digitos.length === 0) {
+                this.classList.remove('invalido');
+                feedbackCpf.innerText = '';
+                return;
+            }
+            if (digitos.length === 11) {
+                if (validarCPF(this.value)) {
+                    this.classList.remove('invalido');
+                    feedbackCpf.className = 'feedback-campo ok';
+                    feedbackCpf.innerText = 'CPF válido.';
+                } else {
+                    this.classList.add('invalido');
+                    feedbackCpf.className = 'feedback-campo erro';
+                    feedbackCpf.innerText = 'CPF inválido. Verifique os números.';
+                }
+            } else {
+                this.classList.remove('invalido');
+                feedbackCpf.innerText = '';
+            }
+        });
+
+        const campoCep = document.getElementById('lead-cep');
+        campoCep.addEventListener('input', function () {
+            this.value = formatarCEP(this.value);
+            cepValidadoComSucesso = false;
+            if (this.value.replace(/\D/g, '').length === 8) {
+                consultarEValidarCEP(this.value);
+            } else {
+                document.getElementById('feedback-cep').innerText = '';
+                this.classList.remove('invalido');
+            }
+        });
+
+        const campoCalcCep = document.getElementById('calc-cep');
+        if (campoCalcCep) {
+            campoCalcCep.addEventListener('input', function () {
+                this.value = formatarCEP(this.value);
+            });
+        }
+
+        const erroPreferencias = document.getElementById('erro-preferencias');
+        const erroEscopo = document.getElementById('erro-escopo');
+        const checkboxAjuda = document.getElementById('lead-ajuda');
+        const inputMarca = document.getElementById('lead-marca');
+        const inputCapacidade = document.getElementById('lead-capacidade');
+
+        document.querySelectorAll('input[name="lead-escopo"]').forEach(function (radio) {
+            radio.addEventListener('change', function () {
+                erroEscopo.innerText = '';
+            });
+        });
+
+        function atualizarEstadoEspecificacoes() {
+            const semPreferencia = checkboxAjuda.checked;
+            if (semPreferencia) {
+                inputMarca.value = '';
+                inputCapacidade.value = '';
+            }
+            inputMarca.disabled = semPreferencia;
+            inputCapacidade.disabled = semPreferencia;
+            inputMarca.style.opacity = semPreferencia ? '0.55' : '1';
+            inputCapacidade.style.opacity = semPreferencia ? '0.55' : '1';
+            erroPreferencias.innerText = '';
+        }
+
+        checkboxAjuda.addEventListener('change', atualizarEstadoEspecificacoes);
+
+        [inputMarca, inputCapacidade].forEach(function (campo) {
+            campo.addEventListener('input', function () {
+                if (this.value.trim() && checkboxAjuda.checked) {
+                    checkboxAjuda.checked = false;
+                    atualizarEstadoEspecificacoes();
+                }
+                erroPreferencias.innerText = '';
+            });
+        });
+
+        async function enviarCartaoConsultivo(event) {
+            event.preventDefault();
+
+            const nomeInput = document.getElementById('lead-nome');
+            const telefoneInput = document.getElementById('lead-telefone');
+            const cpfInput = document.getElementById('lead-cpf');
+            const cepInput = document.getElementById('lead-cep');
+            const erroNome = document.getElementById('erro-nome');
+
+            const nome = nomeInput.value.trim();
+            const telefone = telefoneInput.value.trim();
+            const cpf = cpfInput.value.trim();
+            const cep = cepInput.value.trim();
+            const escopoSelecionado = document.querySelector('input[name="lead-escopo"]:checked');
+            const precisaAjuda = checkboxAjuda.checked;
+            const marca = inputMarca.value.trim();
+            const capacidade = inputCapacidade.value.trim();
+
+            let formularioValido = true;
+
+            erroNome.innerText = '';
+            erroTelefone.innerText = '';
+            erroEscopo.innerText = '';
+            erroPreferencias.innerText = '';
+            nomeInput.classList.remove('invalido');
+            telefoneInput.classList.remove('invalido');
+
+            if (nome.length < 2) {
+                nomeInput.classList.add('invalido');
+                erroNome.innerText = 'Informe seu nome.';
+                formularioValido = false;
+            }
+
+            if (telefone.replace(/\D/g, '').length < 10) {
+                telefoneInput.classList.add('invalido');
+                erroTelefone.innerText = 'Informe um telefone/WhatsApp com DDD.';
+                formularioValido = false;
+            }
+
+            if (cpf.replace(/\D/g, '').length > 0 && !validarCPF(cpf)) {
+                cpfInput.classList.add('invalido');
+                feedbackCpf.className = 'feedback-campo erro';
+                feedbackCpf.innerText = 'CPF inválido. Corrija ou deixe em branco na cotação.';
+                formularioValido = false;
+            }
+
+            const cepOk = cepValidadoComSucesso ? true : await consultarEValidarCEP(cep);
+            if (!cepOk) {
+                formularioValido = false;
+            }
+
+            if (!escopoSelecionado) {
+                erroEscopo.innerText = 'Selecione o que você pretende adquirir.';
+                formularioValido = false;
+            }
+
+            const informouAlgumaEspecificacao = Boolean(marca || capacidade);
+            if (!precisaAjuda && !informouAlgumaEspecificacao) {
+                erroPreferencias.innerText = 'Marque que ainda não sabe marca/capacidade ou preencha ao menos um campo.';
+                formularioValido = false;
+            }
+
+            if (!formularioValido) {
+                return;
+            }
+
+            let mensagem = `Olá, JMS! Vim pela *Venda Consultiva* no site e gostaria de um orçamento:\n\n`;
+            mensagem += `• Nome: ${nome}\n`;
+            mensagem += `• Telefone: ${telefone}\n`;
+            if (cpf) mensagem += `• CPF: ${cpf}\n`;
+            mensagem += `• CEP: ${cep}${enderecoCepValidado ? ` (${enderecoCepValidado})` : ''}\n`;
+            mensagem += `• Interesse: ${escopoSelecionado.value}\n`;
+            if (precisaAjuda) mensagem += `• Orientação: Ainda não sabe marca ou capacidade (quer orientação)\n`;
+            if (marca) mensagem += `• Marca: ${marca}\n`;
+            if (capacidade) mensagem += `• Capacidade: ${capacidade}\n`;
+
+            const numeroWhatsApp = "5571996836999";
+            const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+            window.open(url, '_blank');
+        }
+
+        let fatorSolSelecionado = 600;
+        let potenciaCalculadaGlobal = 0;
+
+        function selecionarSol(valor, tipo) {
+            fatorSolSelecionado = valor;
+            const btnManha = document.getElementById('btn-sol-manha');
+            const btnTarde = document.getElementById('btn-sol-tarde');
+
+            if (tipo === 'manha') {
+                btnManha.style.border = '2px solid #0066c8';
+                btnManha.style.background = '#e7f1ff';
+                btnManha.style.color = '#0066c8';
+                btnManha.style.fontWeight = '700';
+
+                btnTarde.style.border = '1px solid #cbd5e1';
+                btnTarde.style.background = '#ffffff';
+                btnTarde.style.color = '#64748b';
+                btnTarde.style.fontWeight = '600';
+            } else {
+                btnTarde.style.border = '2px solid #0066c8';
+                btnTarde.style.background = '#e7f1ff';
+                btnTarde.style.color = '#0066c8';
+                btnTarde.style.fontWeight = '700';
+
+                btnManha.style.border = '1px solid #cbd5e1';
+                btnManha.style.background = '#ffffff';
+                btnManha.style.color = '#64748b';
+                btnManha.style.fontWeight = '600';
+            }
+        }
+
+        function calcularEExibirResultado() {
+            const areaInput = document.getElementById('calc-area').value;
+            const area = parseFloat(areaInput);
+            const pessoas = parseInt(document.getElementById('calc-pessoas').value, 10);
+
+            if (!area || area <= 0) {
+                alert("Por favor, informe a área aproximada em m².");
+                return;
+            }
+
+            let btu = area * fatorSolSelecionado;
+            if (pessoas > 2) {
+                btu += (pessoas - 2) * 600;
+            }
+
+            if (btu <= 9000) potenciaCalculadaGlobal = 9000;
+            else if (btu <= 12000) potenciaCalculadaGlobal = 12000;
+            else if (btu <= 18000) potenciaCalculadaGlobal = 18000;
+            else if (btu <= 24000) potenciaCalculadaGlobal = 24000;
+            else if (btu <= 30000) potenciaCalculadaGlobal = 30000;
+            else potenciaCalculadaGlobal = 36000;
+
+            document.getElementById('texto-potencia').innerText = `${potenciaCalculadaGlobal.toLocaleString('pt-BR')} BTU/h`;
+
+            const painel = document.getElementById('painel-resultado');
+            painel.style.display = 'block';
+            painel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function levarCapacidadeParaFormulario() {
+            if (!potenciaCalculadaGlobal) return;
+
+            if (checkboxAjuda.checked) {
+                checkboxAjuda.checked = false;
+                atualizarEstadoEspecificacoes();
+            }
+
+            inputCapacidade.value = `${potenciaCalculadaGlobal.toLocaleString('pt-BR')} BTU`;
+            erroPreferencias.innerText = '';
+
+            const cepCalc = document.getElementById('calc-cep').value.trim();
+            if (cepCalc && !campoCep.value.trim()) {
+                campoCep.value = cepCalc;
+                if (cepCalc.replace(/\D/g, '').length === 8) {
+                    consultarEValidarCEP(cepCalc);
+                }
+            }
+
+            const blocoVenda = document.getElementById('venda-consultiva');
+            blocoVenda.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function enviarParaWhatsApp() {
+            const area = document.getElementById('calc-area').value;
+            const pessoas = document.getElementById('calc-pessoas').value;
+            const cep = document.getElementById('calc-cep').value.trim();
+
+            let textoMensagem = `Olá, JMS! ❄️\n\nGostaria de um orçamento para aquisição de um ar-condicionado:\n• Potência estimada: ${potenciaCalculadaGlobal.toLocaleString('pt-BR')} BTU/h\n• Área: ${area} m²\n• Pessoas: ${pessoas}`;
+
+            if (cep) {
+                textoMensagem += `\n• CEP: ${cep}`;
+            }
+
+            const numeroWhatsApp = "5571996836999";
+            const urlFinal = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(textoMensagem)}`;
+            window.open(urlFinal, '_blank');
+        }
+    </script>
+
 </body>
+
 </html>
