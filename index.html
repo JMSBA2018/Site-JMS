@@ -235,93 +235,88 @@
             line-height: 1.45;
         }
 
-        /* Bloco dedicado de Venda Consultiva (fora da grade de serviços para não esticar colunas) */
+        /* Card enxuto de Venda Consultiva */
         .destaque-vendas {
-            margin-top: 32px;
+            margin-top: 28px;
             position: relative;
-            border-radius: 16px;
+            border-radius: 14px;
             overflow: hidden;
             background:
-                linear-gradient(135deg, rgba(5, 19, 34, 0.92) 0%, rgba(7, 27, 45, 0.95) 60%, rgba(11, 44, 71, 0.92) 100%),
+                linear-gradient(135deg, rgba(5, 19, 34, 0.93) 0%, rgba(7, 27, 45, 0.96) 100%),
                 url("imagens/venda-consultiva-jms.webp") center / cover no-repeat;
             border: 2px solid #0066c8;
             color: #ffffff;
-            padding: 28px;
-            box-shadow: 0 10px 28px rgba(7, 27, 45, 0.14);
+            padding: 20px 22px;
+            box-shadow: 0 8px 24px rgba(7, 27, 45, 0.12);
         }
 
         .destaque-vendas-grid {
             display: grid;
-            grid-template-columns: 1fr 1.15fr;
-            gap: 28px;
-            align-items: start;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 20px;
+            align-items: center;
         }
 
         .destaque-vendas-info h3 {
             color: #ffffff;
-            margin: 0 0 10px;
-            font-size: 1.5rem;
+            margin: 0 0 6px;
+            font-size: 1.25rem;
             line-height: 1.3;
         }
 
         .destaque-vendas-info p {
-            color: #e2e8f0;
-            font-size: 0.96rem;
-            line-height: 1.6;
-            margin: 0 0 14px;
-        }
-
-        .destaque-vendas-beneficios {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: grid;
-            gap: 8px;
-            font-size: 0.9rem;
             color: #cbd5e1;
+            font-size: 0.88rem;
+            line-height: 1.45;
+            margin: 0;
         }
 
         .badge-vendas {
             background: rgba(231, 241, 255, 0.95);
             color: var(--primary);
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             font-weight: 800;
-            padding: 5px 12px;
+            padding: 4px 10px;
             border-radius: 12px;
             display: inline-block;
             text-transform: uppercase;
-            margin-bottom: 12px;
+            margin-bottom: 8px;
             width: fit-content;
         }
 
         .cartao-interativo-jms {
             background: rgba(255, 255, 255, 0.98);
             color: var(--text);
-            border-radius: 12px;
-            padding: 18px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+            border-radius: 10px;
+            padding: 13px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .linha-dupla-campos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
         }
 
         .cartao-interativo-jms .campo-grupo {
-            margin-bottom: 10px;
+            margin-bottom: 7px;
         }
 
         .cartao-interativo-jms label.rotulo-campo {
             display: block;
-            font-size: 0.78rem;
+            font-size: 0.73rem;
             font-weight: 700;
             color: #1e293b;
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
 
         .cartao-interativo-jms input[type="text"],
-        .cartao-interativo-jms input[type="tel"],
-        .cartao-interativo-jms input[type="email"] {
+        .cartao-interativo-jms input[type="tel"] {
             width: 100%;
-            padding: 8px 10px;
+            padding: 7px 9px;
             border: 1px solid #cbd5e1;
             border-radius: 6px;
-            font-size: 0.86rem;
+            font-size: 0.82rem;
             color: #0f172a;
             background: #ffffff;
             outline: none;
@@ -338,9 +333,9 @@
 
         .feedback-campo {
             display: block;
-            font-size: 0.74rem;
-            margin-top: 3px;
-            line-height: 1.3;
+            font-size: 0.7rem;
+            margin-top: 2px;
+            line-height: 1.25;
         }
 
         .feedback-campo.erro {
@@ -356,33 +351,33 @@
         .bloco-escopo-compra {
             background: #f8fafc;
             border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            padding: 10px;
-            margin: 10px 0;
+            border-radius: 7px;
+            padding: 7px 9px;
+            margin: 7px 0;
         }
 
         .bloco-escopo-compra .titulo-escopo {
             display: block;
-            font-size: 0.78rem;
+            font-size: 0.73rem;
             font-weight: 700;
             color: #1e293b;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .opcao-caixa-escopo {
             display: flex;
-            align-items: flex-start;
-            gap: 8px;
-            padding: 6px 8px;
-            border-radius: 6px;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 7px;
+            border-radius: 5px;
             background: #ffffff;
             border: 1px solid #e2e8f0;
-            font-size: 0.8rem;
+            font-size: 0.76rem;
             font-weight: 600;
             color: #0f172a;
             cursor: pointer;
-            line-height: 1.35;
-            margin-bottom: 6px;
+            line-height: 1.3;
+            margin-bottom: 4px;
         }
 
         .opcao-caixa-escopo:last-of-type {
@@ -390,9 +385,8 @@
         }
 
         .opcao-caixa-escopo input[type="radio"] {
-            margin-top: 2px;
-            width: 15px;
-            height: 15px;
+            width: 14px;
+            height: 14px;
             flex-shrink: 0;
             accent-color: var(--primary);
             cursor: pointer;
@@ -400,53 +394,44 @@
 
         .cartao-interativo-jms .checkbox-ajuda {
             display: flex;
-            align-items: flex-start;
-            gap: 8px;
+            align-items: center;
+            gap: 7px;
             background: #f0f7ff;
             border: 1px solid #b6d4fe;
-            border-radius: 7px;
-            padding: 8px 10px;
-            margin: 10px 0;
-            font-size: 0.8rem;
+            border-radius: 6px;
+            padding: 6px 8px;
+            margin: 7px 0;
+            font-size: 0.76rem;
             font-weight: 700;
             color: var(--primary-dark);
             cursor: pointer;
-            line-height: 1.35;
+            line-height: 1.3;
         }
 
         .cartao-interativo-jms .checkbox-ajuda input[type="checkbox"] {
-            margin-top: 2px;
-            width: 15px;
-            height: 15px;
+            width: 14px;
+            height: 14px;
             flex-shrink: 0;
             accent-color: var(--primary);
             cursor: pointer;
         }
 
-        .cartao-interativo-jms .grade-especificacoes {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-
         .cartao-interativo-jms .btn-enviar-cartao {
             width: 100%;
-            margin-top: 8px;
+            margin-top: 6px;
             background: var(--accent);
             color: #ffffff;
             border: none;
-            padding: 12px 14px;
-            border-radius: 8px;
+            padding: 10px 12px;
+            border-radius: 7px;
             font-weight: 800;
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             cursor: pointer;
-            transition: background 0.2s ease, transform 0.2s ease;
+            transition: background 0.2s ease;
         }
 
         .cartao-interativo-jms .btn-enviar-cartao:hover {
             background: #1eb954;
-            transform: translateY(-1px);
         }
 
         /* ==================================================
@@ -559,12 +544,32 @@
             }
 
             .destaque-vendas {
-                margin-top: 24px;
-                padding: 18px 14px;
+                margin-top: 20px;
+                padding: 14px 12px;
+                border-radius: 12px;
+            }
+
+            .destaque-vendas-grid {
+                gap: 12px;
             }
 
             .destaque-vendas-info h3 {
-                font-size: 1.2rem;
+                font-size: 1.08rem;
+                margin-bottom: 4px;
+            }
+
+            .destaque-vendas-info p {
+                font-size: 0.82rem;
+                line-height: 1.38;
+            }
+
+            .cartao-interativo-jms {
+                padding: 10px;
+            }
+
+            .linha-dupla-campos {
+                grid-template-columns: 1fr;
+                gap: 0;
             }
 
             .btn-whatsapp {
@@ -749,51 +754,44 @@
                 </div>
             </div>
 
-            <!-- VENDA CONSULTIVA DE AR-CONDICIONADO -->
+            <!-- VENDA CONSULTIVA DE AR-CONDICIONADO (SIMPLIFICADO) -->
             <div class="destaque-vendas">
                 <div class="destaque-vendas-grid">
                     <div class="destaque-vendas-info">
-                        <span class="badge-vendas">Venda Consultiva • Black Friday</span>
+                        <span class="badge-vendas">Venda Consultiva</span>
                         <h3>Compre seu ar-condicionado com orientação técnica</h3>
                         <p>
-                            Ofertas da Black Friday em aparelhos novos com indicação do modelo ideal, nota fiscal, garantia de fábrica e opção de orçamento de instalação.
+                            Aparelhos novos com nota fiscal, garantia de fábrica e opção de orçamento de instalação.
                         </p>
-                        <ul class="destaque-vendas-beneficios">
-                            <li>✓ Indicação técnica de capacidade, voltagem e modelo</li>
-                            <li>✓ Fornecimento oficial com nota fiscal e garantia de fábrica</li>
-                            <li>✓ Possibilidade de orçamento de instalação no mesmo atendimento</li>
-                        </ul>
                     </div>
 
                     <form id="form-cartao-consultivo" class="cartao-interativo-jms" onsubmit="enviarCartaoConsultivo(event)" novalidate>
-                        <div class="campo-grupo">
-                            <label class="rotulo-campo" for="lead-nome">Nome</label>
-                            <input type="text" id="lead-nome" placeholder="Seu nome completo" required>
-                            <span id="erro-nome" class="feedback-campo erro"></span>
+                        <div class="linha-dupla-campos">
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-nome">Nome</label>
+                                <input type="text" id="lead-nome" placeholder="Seu nome" required>
+                                <span id="erro-nome" class="feedback-campo erro"></span>
+                            </div>
+
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
+                                <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
+                                <span id="erro-telefone" class="feedback-campo erro"></span>
+                            </div>
                         </div>
 
-                        <div class="campo-grupo">
-                            <label class="rotulo-campo" for="lead-telefone">Telefone / WhatsApp</label>
-                            <input type="tel" id="lead-telefone" maxlength="15" placeholder="(71) 99999-9999" required>
-                            <span id="erro-telefone" class="feedback-campo erro"></span>
-                        </div>
+                        <div class="linha-dupla-campos">
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-cpf">CPF</label>
+                                <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00" required>
+                                <span id="feedback-cpf" class="feedback-campo"></span>
+                            </div>
 
-                        <div class="campo-grupo">
-                            <label class="rotulo-campo" for="lead-cpf">CPF</label>
-                            <input type="text" id="lead-cpf" maxlength="14" placeholder="000.000.000-00" required>
-                            <span id="feedback-cpf" class="feedback-campo"></span>
-                        </div>
-
-                        <div class="campo-grupo">
-                            <label class="rotulo-campo" for="lead-email">E-mail (opcional)</label>
-                            <input type="email" id="lead-email" placeholder="seuemail@exemplo.com">
-                            <span id="erro-email" class="feedback-campo erro"></span>
-                        </div>
-
-                        <div class="campo-grupo">
-                            <label class="rotulo-campo" for="lead-cep">CEP</label>
-                            <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
-                            <span id="feedback-cep" class="feedback-campo"></span>
+                            <div class="campo-grupo">
+                                <label class="rotulo-campo" for="lead-cep">CEP</label>
+                                <input type="text" id="lead-cep" maxlength="9" placeholder="00000-000" required>
+                                <span id="feedback-cep" class="feedback-campo"></span>
+                            </div>
                         </div>
 
                         <div class="bloco-escopo-compra">
@@ -804,7 +802,7 @@
                             </label>
                             <label class="opcao-caixa-escopo" for="escopo-aparelho-instalacao">
                                 <input type="radio" name="lead-escopo" id="escopo-aparelho-instalacao" value="Aparelho + orçamento de instalação">
-                                <span>Aparelho e também orçamento de instalação</span>
+                                <span>Aparelho e orçamento de instalação</span>
                             </label>
                             <span id="erro-escopo" class="feedback-campo erro"></span>
                         </div>
@@ -814,25 +812,15 @@
                             <span>Preciso de ajuda para escolher o aparelho</span>
                         </label>
 
-                        <div class="grade-especificacoes">
+                        <div class="linha-dupla-campos">
                             <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-marca">Marca</label>
+                                <label class="rotulo-campo" for="lead-marca">Marca (opcional)</label>
                                 <input type="text" id="lead-marca" placeholder="Ex: LG, Gree">
                             </div>
 
                             <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-capacidade">Capacidade</label>
+                                <label class="rotulo-campo" for="lead-capacidade">Capacidade (opcional)</label>
                                 <input type="text" id="lead-capacidade" placeholder="Ex: 12.000 BTU">
-                            </div>
-
-                            <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-voltagem">Voltagem</label>
-                                <input type="text" id="lead-voltagem" placeholder="Ex: 220V / 110V">
-                            </div>
-
-                            <div class="campo-grupo" style="margin-bottom: 0;">
-                                <label class="rotulo-campo" for="lead-modelo">Modelo</label>
-                                <input type="text" id="lead-modelo" placeholder="Ex: Hi-Wall Inverter">
                             </div>
                         </div>
                         <span id="erro-preferencias" class="feedback-campo erro"></span>
@@ -1074,7 +1062,7 @@
         erroPreferencias.innerText = '';
     });
 
-    ['lead-marca', 'lead-capacidade', 'lead-voltagem', 'lead-modelo'].forEach(function(id) {
+    ['lead-marca', 'lead-capacidade'].forEach(function(id) {
         document.getElementById(id).addEventListener('input', function() {
             erroPreferencias.innerText = '';
         });
@@ -1086,34 +1074,26 @@
         const nomeInput = document.getElementById('lead-nome');
         const telefoneInput = document.getElementById('lead-telefone');
         const cpfInput = document.getElementById('lead-cpf');
-        const emailInput = document.getElementById('lead-email');
         const cepInput = document.getElementById('lead-cep');
-
         const erroNome = document.getElementById('erro-nome');
-        const erroEmail = document.getElementById('erro-email');
 
         const nome = nomeInput.value.trim();
         const telefone = telefoneInput.value.trim();
         const cpf = cpfInput.value.trim();
-        const email = emailInput.value.trim();
         const cep = cepInput.value.trim();
         const escopoSelecionado = document.querySelector('input[name="lead-escopo"]:checked');
         const precisaAjuda = document.getElementById('lead-ajuda').checked;
         const marca = document.getElementById('lead-marca').value.trim();
         const capacidade = document.getElementById('lead-capacidade').value.trim();
-        const voltagem = document.getElementById('lead-voltagem').value.trim();
-        const modelo = document.getElementById('lead-modelo').value.trim();
 
         let formularioValido = true;
 
         erroNome.innerText = '';
         erroTelefone.innerText = '';
-        erroEmail.innerText = '';
         erroEscopo.innerText = '';
         erroPreferencias.innerText = '';
         nomeInput.classList.remove('invalido');
         telefoneInput.classList.remove('invalido');
-        emailInput.classList.remove('invalido');
 
         if (nome.length < 2) {
             nomeInput.classList.add('invalido');
@@ -1130,13 +1110,7 @@
         if (!validarCPF(cpf)) {
             cpfInput.classList.add('invalido');
             feedbackCpf.className = 'feedback-campo erro';
-            feedbackCpf.innerText = 'Informe um CPF válido para prosseguir.';
-            formularioValido = false;
-        }
-
-        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            emailInput.classList.add('invalido');
-            erroEmail.innerText = 'E-mail inválido.';
+            feedbackCpf.innerText = 'Informe um CPF válido.';
             formularioValido = false;
         }
 
@@ -1146,13 +1120,13 @@
         }
 
         if (!escopoSelecionado) {
-            erroEscopo.innerText = 'Selecione se pretende somente o aparelho ou aparelho e orçamento de instalação.';
+            erroEscopo.innerText = 'Selecione o que você pretende adquirir.';
             formularioValido = false;
         }
 
-        const informouAlgumaEspecificacao = Boolean(marca || capacidade || voltagem || modelo);
+        const informouAlgumaEspecificacao = Boolean(marca || capacidade);
         if (!precisaAjuda && !informouAlgumaEspecificacao) {
-            erroPreferencias.innerText = 'Marque "Preciso de ajuda para escolher o aparelho" ou preencha ao menos uma preferência (Marca, Capacidade, Voltagem ou Modelo).';
+            erroPreferencias.innerText = 'Marque que precisa de ajuda ou informe marca/capacidade.';
             formularioValido = false;
         }
 
@@ -1160,18 +1134,15 @@
             return;
         }
 
-        let mensagem = `Olá, JMS! Vim pela *Venda Consultiva de Ar-Condicionado* no site e gostaria de receber um orçamento:\n\n`;
+        let mensagem = `Olá, JMS! Vim pela *Venda Consultiva* no site e gostaria de um orçamento:\n\n`;
         mensagem += `• Nome: ${nome}\n`;
         mensagem += `• Telefone: ${telefone}\n`;
         mensagem += `• CPF: ${cpf}\n`;
-        if (email) mensagem += `• E-mail: ${email}\n`;
         mensagem += `• CEP: ${cep}${enderecoCepValidado ? ` (${enderecoCepValidado})` : ''}\n`;
         mensagem += `• Interesse: ${escopoSelecionado.value}\n`;
-        if (precisaAjuda) mensagem += `• Orientação na escolha: Preciso de orientação na escolha do aparelho\n`;
+        if (precisaAjuda) mensagem += `• Orientação: Precisa de ajuda para escolher o aparelho\n`;
         if (marca) mensagem += `• Marca: ${marca}\n`;
         if (capacidade) mensagem += `• Capacidade: ${capacidade}\n`;
-        if (voltagem) mensagem += `• Voltagem: ${voltagem}\n`;
-        if (modelo) mensagem += `• Modelo: ${modelo}\n`;
 
         const numeroWhatsApp = "5571996836999";
         const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
